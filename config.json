@@ -1,0 +1,19 @@
+{
+  "_leia": "Dados do escritório. Depois de editar, rode: node build.mjs — o site pronto sai na pasta publicar/.",
+  "NOME": "Gabriel Dias Ferreira",
+  "OAB": "OAB/SP 548.663",
+  "CIDADE": "São João da Boa Vista",
+  "UF": "SP",
+  "TELEFONE": "(19) 99156-0019",
+  "WHATSAPP": "5519991560019",
+  "EMAIL": "diasferreiraadvocacia@gmail.com",
+  "DOMINIO": "https://ferreira262880.github.io/site-diasferreira",
+  "GOOGLE_PERFIL": "https://www.google.com/search?q=Dias+Ferreira+Advocacia",
+  "HORARIO": "Segunda a sexta, das 9h às 18h",
+  "NOTA_GOOGLE": "5,0",
+  "TOTAL_AVALIACOES": "10",
+  "TELEFONE_2": "(19) 99552-5368",
+  "AREA_CLIENTE": "https://asdvcrm.lovable.app/cliente",
+  "CRM_LEADS": "https://asdvcrm.lovable.app/api/public/site-lead",
+  "CRM_ESCRITORIO": "c3d76248-baa7-41a7-b33c-54488638463e"
+}

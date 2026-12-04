@@ -1,0 +1,428 @@
+<!--meta {"title":"Advogado Criminalista em {{CIDADE}} | Dias Ferreira Advocacia","description":"Advocacia criminal estratégica em {{CIDADE}}/{{UF}}: Tribunal do Júri, Tráfico de Drogas, prisão em flagrante e habeas corpus. Atuação técnica, transparente e proativa. Nota 5,0 no Google.","priority":"1.0"} -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+{{> head}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["LegalService", "LocalBusiness"],
+      "@id": "{{DOMINIO}}/#escritorio",
+      "name": "Dias Ferreira Advocacia",
+      "url": "{{DOMINIO}}/",
+      "logo": "{{DOMINIO}}/assets/img/emblema-navy.png",
+      "image": "{{DOMINIO}}/assets/img/og-image.jpg",
+      "description": "Escritório de advocacia criminal com atuação em Tribunal do Júri, Lei de Drogas e defesa criminal, e atendimento em Direito de Família, Sucessões, Contratos e Previdenciário.",
+      "telephone": "{{TELEFONE}}",
+      "email": "{{EMAIL}}",
+      "address": { "@type": "PostalAddress", "addressLocality": "{{CIDADE}}", "addressRegion": "{{UF}}", "addressCountry": "BR" },
+      "areaServed": { "@type": "AdministrativeArea", "name": "{{CIDADE}} – {{UF}}" },
+      "openingHours": "Mo-Fr 09:00-18:00",
+      "sameAs": ["{{GOOGLE_PERFIL}}"],
+      "founder": { "@id": "{{DOMINIO}}/#advogado" },
+      "knowsAbout": ["Direito Penal", "Tribunal do Júri", "Lei de Drogas", "Habeas Corpus", "Execução Penal", "Direito de Família", "Direito das Sucessões", "Contratos", "Direito Previdenciário"]
+    },
+    {
+      "@type": "Person",
+      "@id": "{{DOMINIO}}/#advogado",
+      "name": "{{NOME}}",
+      "jobTitle": "Advogado Criminalista",
+      "image": "{{DOMINIO}}/assets/img/gabriel-retrato.webp",
+      "worksFor": { "@id": "{{DOMINIO}}/#escritorio" },
+      "hasCredential": { "@type": "EducationalOccupationalCredential", "credentialCategory": "Pós-graduação", "name": "Especialização em Direito Penal e Criminologia", "recognizedBy": { "@type": "CollegeOrUniversity", "name": "Pontifícia Universidade Católica (PUC)" } }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "{{DOMINIO}}/#site",
+      "url": "{{DOMINIO}}/",
+      "name": "Dias Ferreira Advocacia",
+      "inLanguage": "pt-BR",
+      "publisher": { "@id": "{{DOMINIO}}/#escritorio" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Quando devo procurar um advogado criminalista?", "acceptedAnswer": { "@type": "Answer", "text": "O quanto antes — de preferência antes de qualquer depoimento. Uma intimação para depor, uma busca e apreensão, uma prisão em flagrante ou a notícia de que existe um inquérito são momentos em que a orientação técnica evita erros difíceis de corrigir depois." } },
+        { "@type": "Question", "name": "O que acontece depois de uma prisão em flagrante?", "acceptedAnswer": { "@type": "Answer", "text": "A pessoa presa deve ser apresentada a um juiz em até 24 horas na audiência de custódia. Ali se analisa a legalidade da prisão e se ela será relaxada, convertida em preventiva ou substituída por liberdade provisória, com ou sem medidas cautelares. A atuação da defesa nesse momento é decisiva." } },
+        { "@type": "Question", "name": "O escritório atende casos fora de {{CIDADE}}?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. Com o processo eletrônico, atuamos em processos de outras comarcas e nos tribunais superiores. Audiências e sessões presenciais são avaliadas caso a caso." } },
+        { "@type": "Question", "name": "Como são definidos os honorários?", "acceptedAnswer": { "@type": "Answer", "text": "Os honorários são definidos após a análise do caso, considerando sua complexidade, a fase processual e o trabalho envolvido, sempre com base na tabela da OAB e formalizados em contrato escrito." } },
+        { "@type": "Question", "name": "O atendimento é sigiloso?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. O sigilo profissional é dever do advogado e se aplica desde o primeiro contato, inclusive quando o caso não chega a ser contratado." } }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+{{> header}}
+<main id="conteudo">
+
+  <section class="hero">
+    <div class="wrap hero__grade">
+      <div class="hero__texto">
+        <p class="rotulo">Advocacia Criminal · {{CIDADE}} – {{UF}}</p>
+        <h1>Defesa criminal com técnica, estratégia e <em>transparência</em>.</h1>
+        <p class="hero__lead">Quando a liberdade, o nome e o futuro de alguém estão em jogo, não há espaço para improviso. Atuamos em cada fase da persecução penal — do inquérito ao plenário do Júri — com estudo aprofundado do caso e comunicação clara em todas as etapas.</p>
+        <div class="hero__acoes">
+          <a class="btn" href="{{WHATS_LINK}}" target="_blank" rel="noopener">Falar com o advogado</a>
+          <a class="btn btn--linha" href="#areas">Áreas de atuação</a>
+        </div>
+        <div class="selos">
+          <div class="selo"><strong>{{NOTA_GOOGLE}} <span class="estrelas" aria-hidden="true">★★★★★</span></strong><span>Nota no Google<br>{{TOTAL_AVALIACOES}} avaliações</span></div>
+          <div class="selo"><strong>PUC</strong><span>Pós-graduação em Direito<br>Penal e Criminologia</span></div>
+          <div class="selo"><strong>Júri</strong><span>Defesa em plenário<br>e em todas as fases</span></div>
+        </div>
+      </div>
+      <div class="hero__foto">
+        <img src="{{ROOT}}assets/img/gabriel-escritorio.webp" alt="{{NOME}}, advogado criminalista do escritório Dias Ferreira Advocacia" width="1024" height="1024" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <div class="faixa" aria-label="Diferenciais">
+    <div class="wrap faixa__in">
+      <p class="faixa__item"><b>Atendimento direto</b>Você fala com o advogado responsável pelo seu caso.</p>
+      <p class="faixa__item"><b>Sigilo absoluto</b>Desde a primeira mensagem, contratando ou não.</p>
+      <p class="faixa__item"><b>Comunicação clara</b>Cada movimentação explicada sem juridiquês.</p>
+      <p class="faixa__item"><b>Todo o país</b>Processos eletrônicos e atuação nos tribunais superiores.</p>
+    </div>
+  </div>
+
+  <section class="secao" id="areas" aria-labelledby="areas-t">
+    <div class="wrap">
+      <div class="secao__cab revela">
+        <div>
+          <p class="rotulo">Áreas de atuação</p>
+          <h2 id="areas-t">Especialidade no Direito Penal. Solidez também no Direito Civil.</h2>
+        </div>
+        <p>O núcleo do escritório é a advocacia criminal, com foco no Tribunal do Júri e na Lei de Drogas. Para as demandas da vida civil — família, herança, contratos e benefícios do INSS — mantemos o mesmo padrão de técnica e acompanhamento.</p>
+      </div>
+
+      <div class="areas revela">
+        <a class="area area--destaque" href="{{ROOT}}areas/tribunal-do-juri/">
+          <span class="area__n">01 — Foco principal</span>
+          <h3>Tribunal do Júri</h3>
+          <p>Defesa em crimes dolosos contra a vida — homicídio, tentativa de homicídio e feminicídio — com preparação minuciosa para cada fase, da resposta à acusação à sustentação oral diante dos jurados.</p>
+          <ul>
+            <li>Homicídio simples e qualificado</li>
+            <li>Tentativa de homicídio</li>
+            <li>Feminicídio</li>
+            <li>Legítima defesa</li>
+            <li>Pronúncia e recursos</li>
+            <li>Plenário do Júri</li>
+          </ul>
+          <span class="area__mais">Conhecer a atuação</span>
+        </a>
+        <a class="area" href="{{ROOT}}areas/trafico-de-drogas/">
+          <span class="area__n">02 — Foco principal</span>
+          <h3>Tráfico de Drogas</h3>
+          <p>Defesa técnica na Lei 11.343/2006: legalidade da abordagem e da busca, cadeia de custódia, desclassificação para uso e tráfico privilegiado.</p>
+          <span class="area__mais">Conhecer a atuação</span>
+        </a>
+        <a class="area" href="{{ROOT}}areas/defesa-criminal/">
+          <span class="area__n">03</span>
+          <h3>Prisão em flagrante e Habeas Corpus</h3>
+          <p>Audiência de custódia, pedidos de liberdade, revogação de prisão preventiva e habeas corpus nos tribunais.</p>
+          <span class="area__mais">Conhecer a atuação</span>
+        </a>
+        <a class="area" href="{{ROOT}}areas/defesa-criminal/">
+          <span class="area__n">04</span>
+          <h3>Inquérito e processo criminal</h3>
+          <p>Acompanhamento em depoimentos, defesa em ações penais, acordo de não persecução penal e crimes patrimoniais, de trânsito e de violência doméstica.</p>
+          <span class="area__mais">Conhecer a atuação</span>
+        </a>
+        <a class="area" href="{{ROOT}}areas/defesa-criminal/#execucao">
+          <span class="area__n">05</span>
+          <h3>Execução Penal</h3>
+          <p>Progressão de regime, livramento condicional, remição e unificação de penas — para que a pena seja cumprida exatamente nos limites da lei.</p>
+          <span class="area__mais">Conhecer a atuação</span>
+        </a>
+      </div>
+
+      <div class="areas__civil revela">
+        <p class="rotulo">Direito Civil e Previdenciário</p>
+        <div class="areas areas--civil">
+          <a class="area" href="{{ROOT}}areas/direito-civil/#familia">
+            <h3>Família</h3>
+            <p>Divórcio, guarda, convivência, pensão alimentícia e união estável.</p>
+            <span class="area__mais">Saiba mais</span>
+          </a>
+          <a class="area" href="{{ROOT}}areas/direito-civil/#sucessoes">
+            <h3>Sucessões</h3>
+            <p>Inventário judicial e extrajudicial, partilha, testamento e planejamento.</p>
+            <span class="area__mais">Saiba mais</span>
+          </a>
+          <a class="area" href="{{ROOT}}areas/direito-civil/#contratos">
+            <h3>Contratos</h3>
+            <p>Elaboração, revisão e consultoria para negociações mais seguras.</p>
+            <span class="area__mais">Saiba mais</span>
+          </a>
+          <a class="area" href="{{ROOT}}areas/direito-civil/#previdenciario">
+            <h3>Previdenciário</h3>
+            <p>Aposentadorias, BPC/LOAS, auxílios e revisão de benefícios do INSS.</p>
+            <span class="area__mais">Saiba mais</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao secao--papel" aria-labelledby="pilares-t">
+    <div class="wrap">
+      <div class="secao__cab revela">
+        <div>
+          <p class="rotulo">Como pensamos a advocacia</p>
+          <h2 id="pilares-t">Quatro compromissos que orientam cada caso.</h2>
+        </div>
+        <p>Um processo criminal costuma chegar em um dos momentos mais difíceis da vida de alguém. Por isso, a forma de conduzir o caso importa tanto quanto o conhecimento técnico.</p>
+      </div>
+      <div class="pilares">
+        <article class="pilar revela">
+          <span class="pilar__n">01</span>
+          <h3>Transparência</h3>
+          <p>Você sabe exatamente em que pé está o processo, quais são os riscos reais e o que cada decisão implica. Sem promessas vazias, sem surpresas.</p>
+        </article>
+        <article class="pilar revela">
+          <span class="pilar__n">02</span>
+          <h3>Técnica</h3>
+          <p>Leitura integral dos autos, estudo da jurisprudência atual e atenção a cada detalhe que pode mudar o rumo do caso — da legalidade da prova à dosimetria da pena.</p>
+        </article>
+        <article class="pilar revela">
+          <span class="pilar__n">03</span>
+          <h3>Estratégia</h3>
+          <p>Cada caso tem uma tese construída desde o início, pensando não só no próximo ato, mas em onde o processo pode chegar — inclusive nos tribunais superiores.</p>
+        </article>
+        <article class="pilar revela">
+          <span class="pilar__n">04</span>
+          <h3>Proatividade</h3>
+          <p>Não esperamos o processo andar sozinho. Antecipamos movimentos, produzimos prova defensiva e agimos rápido nos momentos em que o tempo faz diferença.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="escritorio" aria-labelledby="sobre-t">
+    <div class="wrap sobre">
+      <div class="sobre__foto revela">
+        <img src="{{ROOT}}assets/img/gabriel-retrato.webp" alt="Retrato de {{NOME}}, advogado criminalista" width="900" height="900" loading="lazy">
+        <div class="sobre__assin"><strong>{{NOME}}</strong><span>Advogado · {{OAB}}</span></div>
+      </div>
+      <div class="sobre__texto revela">
+        <p class="rotulo">O escritório</p>
+        <h2 id="sobre-t">Advocacia criminal feita com rigor — e com proximidade.</h2>
+        <p class="grande">A Dias Ferreira Advocacia nasceu da convicção de que uma boa defesa combina profundidade técnica com presença constante ao lado do cliente.</p>
+        <p>À frente do escritório, {{NOME}} dedica sua atuação ao Direito Penal, com ênfase no Tribunal do Júri e nos crimes da Lei de Drogas. Sua formação em Direito Penal e Criminologia pela PUC sustenta uma advocacia que olha para além do tipo penal: considera a pessoa, o contexto e cada brecha de legalidade que o processo apresenta.</p>
+        <p>O resultado é uma condução estratégica, em que cada passo é planejado e explicado — e em que o cliente nunca fica sem resposta.</p>
+        <ul class="formacao">
+          <li><span>Formação</span><span>Pós-graduação em Direito Penal e Criminologia — PUC</span></li>
+          <li><span>Foco</span><span>Tribunal do Júri, Lei de Drogas e prisões cautelares</span></li>
+          <li><span>Também atende</span><span>Família, Sucessões, Contratos e Previdenciário</span></li>
+        </ul>
+        <a class="seta" href="{{WHATS_LINK}}" target="_blank" rel="noopener">Agendar uma conversa</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao secao--escura" aria-labelledby="metodo-t">
+    <div class="wrap">
+      <div class="secao__cab revela">
+        <div>
+          <p class="rotulo rotulo--claro">Como funciona</p>
+          <h2 id="metodo-t">Do primeiro contato à solução do caso.</h2>
+        </div>
+        <p>Um processo claro, para que você saiba o que esperar em cada etapa.</p>
+      </div>
+      <div class="metodo revela">
+        <div class="passo"><h3>Escuta</h3><p>Você relata a situação com tranquilidade e sigilo. Entendemos o que aconteceu, o que já existe no processo e o que mais preocupa.</p></div>
+        <div class="passo"><h3>Diagnóstico</h3><p>Analisamos documentos e autos e apresentamos uma leitura honesta: riscos, possibilidades e prazos envolvidos.</p></div>
+        <div class="passo"><h3>Estratégia</h3><p>Definimos a tese e o plano de atuação — e você entende o porquê de cada escolha antes de ela ser feita.</p></div>
+        <div class="passo"><h3>Acompanhamento</h3><p>Atuação ativa em cada ato e retorno constante sobre andamentos, audiências e decisões.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="app" aria-labelledby="app-t">
+    <div class="wrap app">
+      <div class="app__texto revela">
+        <p class="rotulo">Exclusivo para clientes</p>
+        <h2 id="app-t">Seu processo na palma da mão.</h2>
+        <p class="grande">Todo cliente da Dias Ferreira Advocacia recebe acesso ao nosso aplicativo exclusivo.</p>
+        <p>Nele, você acompanha a evolução do seu processo e organiza a parte financeira do contrato, a qualquer hora, sem precisar ligar para saber em que pé está.</p>
+        <ul class="app__lista">
+          <li><b>Andamento do processo</b>Movimentações e publicações atualizadas, explicadas de forma simples.</li>
+          <li><b>Gestão financeira</b>Parcelas, vencimentos e pagamentos em um só lugar, com a cobrança em dia.</li>
+          <li><b>Acesso seguro</b>Login individual, disponível no celular e no computador.</li>
+        </ul>
+        <a class="btn btn--linha" href="{{AREA_CLIENTE}}" target="_blank" rel="noopener">Já sou cliente: acessar</a>
+      </div>
+      <div class="app__visual revela" aria-hidden="true">
+        <div class="cel">
+          <div class="cel__tela">
+            <div class="cel__topo"><img src="{{ROOT}}assets/img/emblema-white.png" alt="" width="22" height="18"><span>Área do cliente</span></div>
+            <p class="cel__ola">Olá, Maria</p>
+            <div class="cel__card">
+              <p class="cel__rot">Meu processo</p>
+              <p class="cel__num">Ação penal · 1ª Vara Criminal</p>
+              <ol class="cel__linha">
+                <li class="ok"><b>Audiência designada</b><span>12/11</span></li>
+                <li class="ok"><b>Resposta à acusação protocolada</b><span>28/10</span></li>
+                <li><b>Denúncia recebida</b><span>15/10</span></li>
+              </ol>
+            </div>
+            <div class="cel__card">
+              <p class="cel__rot">Financeiro</p>
+              <div class="cel__barra"><span style="width:60%"></span></div>
+              <p class="cel__fin"><span>3 de 5 parcelas pagas</span><b>Em dia</b></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" aria-label="Atendimento em casos urgentes">
+    <div class="wrap">
+      <div class="urgente revela">
+        <div class="urgente__ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <div>
+          <h3>Prisão em flagrante, intimação ou busca e apreensão?</h3>
+          <p>Nas primeiras horas, decisões importantes são tomadas — inclusive na audiência de custódia. Procure orientação antes de prestar qualquer depoimento.</p>
+        </div>
+        <a class="btn" href="{{WHATS_LINK}}" target="_blank" rel="noopener">Falar agora</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao secao--papel" id="avaliacoes" aria-labelledby="aval-t">
+    <div class="wrap">
+      <div class="secao__cab revela">
+        <div>
+          <p class="rotulo">Avaliações</p>
+          <h2 id="aval-t">A confiança de quem já passou por aqui.</h2>
+        </div>
+        <p>Avaliações públicas deixadas por clientes no perfil do escritório no Google.</p>
+      </div>
+      <div class="nota">
+        <aside class="nota__resumo revela">
+          <span class="google"><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45.1 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h11.8c-.5 2.8-2.1 5.1-4.4 6.7v5.5h7.1c4.2-3.8 6.6-9.5 6.6-16.2z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.3l-7.1-5.5c-2 1.3-4.5 2.1-7.4 2.1-5.7 0-10.6-3.8-12.3-9H4.4v5.7C8 41.1 15.4 46 24 46z"/><path fill="#FBBC05" d="M11.7 28.3c-.4-1.3-.7-2.8-.7-4.3s.3-3 .7-4.3V14H4.4C2.9 17 2 20.4 2 24s.9 7 2.4 10l7.3-5.7z"/><path fill="#EA4335" d="M24 10.7c3.2 0 6.1 1.1 8.4 3.3l6.3-6.3C34.9 4.2 29.9 2 24 2 15.4 2 8 6.9 4.4 14l7.3 5.7c1.7-5.2 6.6-9 12.3-9z"/></svg>Perfil no Google</span>
+          <div class="nota__num">{{NOTA_GOOGLE}} <small>/ 5</small></div>
+          <span class="estrelas" aria-label="5 de 5 estrelas">★★★★★</span>
+          <p>Média de {{TOTAL_AVALIACOES}} avaliações — todas com cinco estrelas.</p>
+          <a class="seta" href="{{GOOGLE_PERFIL}}" target="_blank" rel="noopener">Ver no Google</a>
+        </aside>
+        <div class="depos">
+          <figure class="depo revela">
+            <blockquote>Conduziu o meu caso com muita transparência e me passou total segurança. Extremamente profissional, atencioso e com conhecimento técnico impecável.</blockquote>
+            <figcaption><span class="ini">R</span><span><b>Rebeca M.</b> · Google</span></figcaption>
+          </figure>
+          <figure class="depo revela">
+            <blockquote>Muito competente, dedicado e atencioso. Desde o primeiro contato demonstrou conhecimento, segurança e clareza nas orientações, sempre explicando tudo de forma simples.</blockquote>
+            <figcaption><span class="ini">L</span><span><b>Leonardo M.</b> · Google</span></figcaption>
+          </figure>
+          <figure class="depo revela">
+            <blockquote>Lidou com a minha situação com muita clareza e profissionalismo. Todas as dúvidas que eu tinha, ele explicou perfeitamente.</blockquote>
+            <figcaption><span class="ini">B</span><span><b>Bruno R.</b> · Google</span></figcaption>
+          </figure>
+          <figure class="depo revela">
+            <blockquote>Fui muito bem atendida, sanou todas as minhas dúvidas, além de trazer segurança explicando cada ponto bem detalhado e com muita simplicidade.</blockquote>
+            <figcaption><span class="ini">L</span><span><b>Layla</b> · Google</span></figcaption>
+          </figure>
+          <figure class="depo revela">
+            <blockquote>Super atencioso e prestativo, me ajudou a resolver o problema com muita capacidade e profissionalismo.</blockquote>
+            <figcaption><span class="ini">L</span><span><b>Leonardo S.</b> · Google</span></figcaption>
+          </figure>
+          <figure class="depo revela">
+            <blockquote>Fui muito bem atendido e tive todas as minhas dúvidas esclarecidas durante a consultoria e revisão de contratos.</blockquote>
+            <figcaption><span class="ini">S</span><span><b>Samuel D.</b> · Google</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="duvidas" aria-labelledby="faq-t">
+    <div class="wrap">
+      <div class="secao__cab secao__cab--centro revela">
+        <p class="rotulo">Dúvidas frequentes</p>
+        <h2 id="faq-t">O que as pessoas costumam perguntar.</h2>
+      </div>
+      <div class="faq revela">
+        <details>
+          <summary>Quando devo procurar um advogado criminalista?</summary>
+          <div><p>O quanto antes — de preferência <strong>antes de qualquer depoimento</strong>. Uma intimação para depor na delegacia, uma busca e apreensão, uma prisão em flagrante ou a notícia de que existe um inquérito são momentos em que a orientação técnica evita erros difíceis de corrigir depois. Muitas defesas bem-sucedidas são construídas ainda na fase de investigação.</p></div>
+        </details>
+        <details>
+          <summary>O que acontece depois de uma prisão em flagrante?</summary>
+          <div><p>A pessoa presa deve ser apresentada a um juiz em até 24 horas, na <strong>audiência de custódia</strong>. Nela se verifica a legalidade da prisão e se decide se ela será relaxada, convertida em preventiva ou substituída por liberdade provisória, com ou sem medidas cautelares. Chegar a essa audiência com uma defesa preparada faz diferença.</p></div>
+        </details>
+        <details>
+          <summary>Fui intimado para depor. Preciso ir com advogado?</summary>
+          <div><p>É altamente recomendável. Você tem direito de ser acompanhado por advogado e de permanecer em silêncio. Antes do depoimento, avaliamos em que condição você está sendo ouvido — testemunha ou investigado — e qual a melhor postura para o seu caso.</p></div>
+        </details>
+        <details>
+          <summary>Como acompanho o andamento do meu processo?</summary>
+          <div><p>Todo cliente do escritório recebe acesso à nossa <a href="#app">área do cliente</a>, um aplicativo exclusivo em que é possível acompanhar as movimentações do processo e a parte financeira do contrato. E, sempre que precisar, você fala diretamente com o advogado responsável.</p></div>
+        </details>
+        <details>
+          <summary>O escritório atende casos fora de {{CIDADE}}?</summary>
+          <div><p>Sim. Com o processo eletrônico, atuamos em processos de outras comarcas e estados, além dos tribunais superiores (STJ e STF). A necessidade de presença física em audiências e sessões é avaliada caso a caso.</p></div>
+        </details>
+        <details>
+          <summary>Como são definidos os honorários?</summary>
+          <div><p>Os honorários são definidos após a análise do caso, considerando sua complexidade, a fase em que o processo se encontra e o trabalho envolvido, com base na tabela da OAB. Tudo é formalizado em contrato escrito, com clareza sobre o que está incluído.</p></div>
+        </details>
+        <details>
+          <summary>O atendimento é sigiloso?</summary>
+          <div><p>Sim. O sigilo profissional é um dever do advogado e vale desde a primeira mensagem — inclusive se você decidir não contratar o escritório.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao secao--papel" id="contato" aria-labelledby="contato-t">
+    <div class="wrap contato">
+      <div class="revela">
+        <p class="rotulo">Contato</p>
+        <h2 id="contato-t">Fale com o escritório.</h2>
+        <p>Atendimento presencial em {{CIDADE}} e online para todo o país. Responderemos o mais breve possível.</p>
+        <ul class="canais">
+          <li><span>WhatsApp</span><a href="{{WHATS_LINK}}" target="_blank" rel="noopener">{{TELEFONE}}</a></li>
+          <li><span>E-mail</span><a href="mailto:{{EMAIL}}">{{EMAIL}}</a></li>
+          <li><span>Telefone</span><span class="canais__v"><a href="{{TEL_LINK}}">{{TELEFONE}}</a> · <a href="{{TEL2_LINK}}">{{TELEFONE_2}}</a></span></li>
+          <li><span>Atendimento</span><span class="canais__v">{{CIDADE}} – {{UF}}, presencial com hora marcada</span></li>
+          <li><span>Horário</span><span class="canais__v">{{HORARIO}}</span></li>
+        </ul>
+      </div>
+      <form class="form revela" id="form-contato">
+        <h3>Envie uma mensagem</h3>
+        <p>Ao enviar, a conversa abre no WhatsApp do escritório com a sua mensagem pronta.</p>
+        <div class="campo"><label for="f-nome">Nome</label><input id="f-nome" name="nome" required autocomplete="name"></div>
+        <div class="campo"><label for="f-tel">Telefone (WhatsApp)</label><input id="f-tel" name="telefone" type="tel" inputmode="tel" required autocomplete="tel" placeholder="(19) 99999-9999"></div>
+        <div class="campo">
+          <label for="f-area">Assunto</label>
+          <select id="f-area" name="area">
+            <option>Tribunal do Júri</option>
+            <option>Tráfico de Drogas</option>
+            <option>Prisão / Habeas Corpus</option>
+            <option>Inquérito ou processo criminal</option>
+            <option>Execução Penal</option>
+            <option>Família ou Sucessões</option>
+            <option>Contratos</option>
+            <option>Previdenciário</option>
+            <option>Outro assunto</option>
+          </select>
+        </div>
+        <div class="campo"><label for="f-msg">Resumo do caso (opcional)</label><textarea id="f-msg" name="mensagem" placeholder="Não é preciso detalhar — conversaremos com calma."></textarea></div>
+        <button class="btn" type="submit">Enviar pelo WhatsApp</button>
+        <small>Seus dados são usados apenas para o escritório retornar o contato e tratados com sigilo profissional.</small>
+      </form>
+    </div>
+  </section>
+
+</main>
+{{> cta}}
+{{> footer}}
+</body>
+</html>
