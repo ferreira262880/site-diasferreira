@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ferreira262880.github.io/site-diasferreira/sitemap.xml
